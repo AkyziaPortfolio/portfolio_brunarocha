@@ -1,0 +1,51 @@
+/*ONE*/
+#one {
+    display: flex; /* Define um layout flexível */
+    height: 50vh; /* Preenche toda a altura da janela do navegador */
+    width: 100%; /* Preenche toda a largura */
+    margin: 0; /* Remove margens */
+    padding: 0; /* Remove paddings */
+    box-sizing: border-box; /* Garante que padding e bordas sejam inclusos no tamanho total */
+}
+
+/*TWO*/
+#two {
+    display: flex;
+    align-items: center; /* Centraliza verticalmente no layout horizontal */
+    gap: 20px; /* Espaço menor entre a imagem e o texto */
+    /*background-color: rgba(92, 64, 168, 0.63);*/
+    background-color: rgb(59, 72, 99);
+    background-color: #000123;
+}
+
+
+/*THREE*/
+#three {
+    display: flex;
+    align-items: center; /* Centraliza verticalmente no layout horizontal */
+    gap: 20px; /* Espaço menor entre a imagem e o texto */
+    /*background-color: rgba(0, 0, 0, 0.1);*/
+    /*background-color: #2c1e4a;
+    /*cor alternativa: #000123*/
+    background-color: #2e2264;
+}
+
+
+
+/*FOR*/
+#for {
+
+    /*background-color: rgba(92, 64, 168, 0.63);*/
+    background-color:  rgb(59, 72, 99);
+}
+
+
+
+/* Mídia query para telas menores */
+@media screen and (max-width: 1050px) {
+#two {
+    flex-direction: column; /* Coloca os elementos em uma coluna */
+    align-items: center; /* Centraliza horizontalmente */
+    gap: 5px; /* Reduz o espaço entre os elementos */
+}
+}

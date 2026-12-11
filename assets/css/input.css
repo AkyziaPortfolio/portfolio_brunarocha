@@ -1,0 +1,50 @@
+
+
+/* Estilo comum para todos os campos de entrada */
+input {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    -ms-appearance: none;
+    appearance: none;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 0.25em;
+    border: none;
+    border: solid 1px rgba(255, 255, 255, 0.15);
+    color: inherit;
+    display: block;
+    outline: 0;
+    padding: 0 1em;
+    text-decoration: none;
+    width: 100%;
+}
+
+/* Estilo para textarea */
+textarea {
+    font-style: normal;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    -ms-appearance: none;
+    appearance: none;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 0.25em;
+    border: none;
+    border: solid 1px rgba(255, 255, 255, 0.15);
+    color: inherit;
+    display: block;
+    outline: 0;
+    padding: 1em;
+    width: 100%;
+    height: auto; /* Altura ajustável */
+    min-height: 150px; /* Tamanho mínimo */
+    max-height:150px; /* Altura máxima */
+    resize: vertical; /* Permite redimensionamento vertical */
+}
+
+/* Responsividade para telas pequenas */
+@media screen and (max-width: 450px) {
+    textarea {
+        width: 100%;
+        height: auto; /* Ajusta a altura automaticamente */
+        min-height: 100px; /* Tamanho mínimo menor */
+    }
+}

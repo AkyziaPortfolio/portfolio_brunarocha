@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
+
+html{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+
+body{
+    margin: 0;
+	padding: 0;
+	border: 0;
+    color:rgba(255, 255, 255, 0.55);
+    /*background-color:#4d4a88;*/
+   /* background-image: url('assets/img/gif2.gif');*/
+    line-height: 1.75;
+}
+
+div{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+
+/*span{  
+    color: #2e2264;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 0 0 0.5em 0;
+}*/
+h1 {
+    font-weight: bold;
+    color:#2c2264;
+    text-shadow: 2px 2px 5px #000000;/* Sombra no texto */
+    margin: 0;
+    position: relative;   
+    text-align: center;
+    font-family: 'Stencil Std', fantasy;
+   /* background: linear-gradient(90deg, rgba(255, 255, 255, 0.55), #4800ff, rgba(255, 255, 255, 0.55)); /* Gradiente inicial */
+    /* background-size: 200% 200%; /* Expande o gradiente para criar o efeito de movimento */
+    /* -webkit-background-clip: text; /* Recorta o gradiente no texto */
+    /* -webkit-text-fill-color: transparent; /* Torna o fundo do texto transparente */
+   /* animation: gradientShift 10s infinite linear; /* Aplica a animação */
+}
+
+
+h2 {
+    color: rgba(255, 255, 255, 0.55);
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 0 0 0.5em 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Sombra no texto */
+    font-style: italic;
+    /*background: linear-gradient(90deg, rgba(255, 255, 255, 0.55), #4800ff, rgba(255, 255, 255, 0.55)); /* Gradiente inicial */
+    /*background-size: 200% 200%; /* Expande o gradiente para criar o efeito de movimento */
+    /*-webkit-background-clip: text; /* Recorta o gradiente no texto */
+    /*-webkit-text-fill-color: transparent; /* Torna o fundo do texto transparente */
+   /* animation: gradientShift 10s infinite linear; /* Aplica a animação */
+}
+
+h3 {
+    color: rgba(255, 255, 255, 0.55);
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 0 0 0.5em 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Sombra no texto */
+}
+
+p{
+    margin: 0;
+    margin-top: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+    margin: 0 0 2em 0;
+    text-align: justify;
+}
+
+label{
+    margin: 0;
+    margin-top: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+    margin: 0 0 2em 0;
+    text-align: justify;
+}
+
+
+a{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+ul{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+li{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+
+
+footer {
+    font-size: 10px;
+    padding: 1.75em 2em; /* Corrige o padding duplicado */
+    text-align: right;
+    border: 0;
+    vertical-align: baseline;
+    display: flex; /* Removi os prefixos obsoletos para maior clareza */
+    /*background:  #2c1e4a; /* Propriedade correta para gradiente */
+    background: linear-gradient(145deg, #000123, #2e2264); 
+    cursor: default;
+    justify-content: flex-end; /* Alinha o conteúdo à direita */
+}
+
+section{
+    margin: 0;
+	padding: 2.5vh;
+	border: 0;
+	vertical-align: baseline;
+    display: block;
+}
+
+img{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+
+/*div h2:hover {
+    transform: translate(10%, 10%) scale(1.1); /* Apenas aumenta o tamanho */
+   /* }*/
+
+
+.sectionpagina1{
+    margin: 0;
+	padding: 0;
+}
+
+
+.divpagina1 {
+    background: linear-gradient(to right, #3f216e, #8caef1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    height: 50vh; /* Reduz a altura da div para 70% da altura da tela */
+    /*padding: 20px;*/ /* Adiciona um pouco de preenchimento, se necessário */
+}
+
+
+/* Animação do gradiente */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%; /* Começa à esquerda */
+    }
+    100% {
+        background-position: 100% 50%; /* Termina à direita */
+    }
+}
+
+/*.h2paginasseguintes {
+    margin-top: 1.5cm;
+    position: relative;
+    font-size: clamp(25px, 3vw, 50px); /* Mínimo 16px, preferido 3vw, máximo 50px */
+  /*  text-align: left;
+}*/
+
+
+#large-header {
+    position: relative;
+    overflow: hidden;
+    z-index: -1;
+}
+
+#demo-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Keyframes para a animação para o divpagina1 */
+/*@keyframes backgroundFade {
+    0% {
+        background-color: #ca8cca; /* Cinza claro */
+   /* }
+    50% {
+        background-color: #c7eaff; /* Azul claro */
+   /* }
+    50% {
+        background-color: #dfdfdf; /* Volta ao cinza claro */
+   /* }
+}*/
+
+
+
+/*aqui eu divido o box*/
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+
+/* h1:hover{
+    transform: scale(1.01); /* Aumenta o tamanho do texto em 5% para ser mais discreto */
+#two {
+    display: grid;
+    grid-template-columns: 36% 64%;
+    padding: 0;
+    margin: 0;
+    gap: 0;
+    align-items: stretch;
+}
+
+/* Lado do globo */
+#two .image {
+    min-height: 500px;
+    padding: 0;
+    margin: 0;
+    /*background: linear-gradient(145deg, #000123, #2e2264);*/
+}
+
+.globe-background {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /*background: linear-gradient(145deg, #000123, #2e2264);*/
+    overflow: hidden;
+}
+
+#globe-container {
+    width: clamp(260px, 34vw, 560px);
+    height: clamp(260px, 34vw, 560px);
+    max-width: 100%;
+}
+
+
+/* Lado Sobre mim */
+#two .text {
+    min-height: 500px;
+    padding: 3rem;
+    margin: 0;
+    background: #2f3c5e;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-card {
+    background: transparent;
+    padding: 3rem;
+}
+
+.about-label {
+    color: #8caef1;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.about-card h3 {
+    font-size: clamp(1.2rem, 2vw, 1.7rem);
+    margin-bottom: 1rem;
+}
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.about-tags span {
+    position: relative;
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid rgba(108,129,247,.35);
+    border-radius: 50%;
+
+    background: rgba(46,34,100,.7);
+    color: #8caef1;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.about-tags span:hover{
+    background:#2e2264;
+    color:#6cf784;
+    transform:translateY(-3px);
+}
+
+.about-tags span::after{
+    content: attr(data-tooltip);
+
+    position:absolute;
+    bottom:120%;
+    left:50%;
+    transform:translateX(-50%);
+
+    background:#2e2264;
+    color:#6cf784;
+
+    padding:6px 10px;
+    border-radius:6px;
+
+    font-size:12px;
+    white-space:nowrap;
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.25s;
+}
+
+.about-tags span:hover::after{
+    opacity:1;
+    visibility:visible;
+}
+
+.contact-section{
+    display:flex;
+    gap:2rem;
+    align-items:stretch;
+}
+
+.contact-info{
+    flex:1;
+}
+
+.contact-map{
+    flex:1;
+    min-height:320px;
+}
+
+.contact-map iframe{
+    width:100%;
+    height:100%;
+    min-height:320px;
+
+    border:none;
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+
+
+/* As regras de responsividade da página inicial ficam em responsivo.css */

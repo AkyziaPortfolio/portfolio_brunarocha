@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="web.title">WebGIS | Bruna Borges da Rocha</title>
+  <meta name="description" content="Mapas interativos (WebGIS) desenvolvidos por Bruna Borges da Rocha." data-i18n-attr="content:web.desc">
+  <meta name="theme-color" content="#2c2264">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/nav.css">
+  <link rel="stylesheet" href="assets/css/paginas.css">
+  <script src="assets/js/i18n.js"></script>
+</head>
+<body class="pagina">
+<header class="site-header">
+  <a class="brand" href="index.html">Bruna Borges da Rocha<span data-i18n="common.role">Analista SIG</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  <nav id="site-menu" class="site-nav" aria-label="Menu principal" data-i18n-attr="aria-label:common.navLabel">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+      <li><a href="generic.html" data-i18n="nav.solutions">Soluções Geoespaciais</a></li>
+      <li><a href="webgis.html" data-i18n="nav.webgis">WebGIS</a></li>
+      <li><a href="generic2.html" data-i18n="nav.cartography">Cartografia</a></li>
+      <li><a href="generic3.html" data-i18n="nav.reports">Relatórios</a></li>
+      <li><a href="generic4.html" data-i18n="nav.article">Artigo Científico</a></li>
+      <li><a href="index.html#for" data-i18n="nav.contact">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="conteudo">
+  <header class="intro">
+    <h1>WebGIS</h1>
+    <p data-i18n="web.intro">Mapas interativos publicados na web, com consulta de atributos, filtros, medição e download dos dados. Clique na capa para abrir cada WebGIS em uma nova aba.</p>
+  </header>
+
+  <div class="cards duas">
+    <article class="card">
+      <a class="card-media" href="https://akyzia.github.io/webgis_project_-environmental_aspects/" target="_blank" rel="noopener" aria-label="Abrir o WebGIS: Aspectos ambientais de uma área de estudo no Rio dos Porcos (abre em nova aba)" data-i18n-attr="aria-label:web.c1Open">
+        <img src="assets/img/webgis/webgis-rio-dos-porcos.jpg" alt="" loading="lazy" width="1200" height="900">
+        <span class="badge" aria-hidden="true" data-i18n="web.openMap">Acessar ↗</span>
+      </a>
+      <div class="card-body">
+        <p class="eyebrow">WebGIS</p>
+        <h2 class="card-title" data-i18n="web.c1Title">Aspectos ambientais da área de estudo</h2>
+        <p data-i18n="web.c1Text1">Mapa interativo que reúne os dados ambientais de uma área de estudo delimitada em Içara (SC/Brasil). São apresentados o uso e cobertura do solo (pastagem, vegetação densa, acessos, solo exposto, construções/edificações e água), a Área de Preservação Permanente (APP) delimitada conforme a Lei 12.651/2012, a hidrografia da base SIGSC/ANA, o rio principal e os locais de possíveis nascentes.</p>
+        <p data-i18n="web.c1Text2">No mapeamento, a pastagem ocupa cerca de 66% da área e a vegetação densa, 23%. O usuário pode consultar atributos com um clique, abrir a tabela de cada camada, filtrar por atributo, medir distâncias e áreas, trocar o mapa de fundo e baixar os dados em Shapefile, GeoJSON, KML ou CSV.</p>
+        <ul class="tags">
+          <li>OpenLayers</li>
+          <li>JavaScript</li>
+          <li>HTML/CSS</li>
+          <li>GeoJSON</li>
+          <li>QGIS</li>
+          <li>GitHub Pages</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://akyzia.github.io/webgis_project_-environmental_aspects/" target="_blank" rel="noopener" data-i18n="web.open">Acessar ↗</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card-media" href="https://akyzia.github.io/webgis_project/" target="_blank" rel="noopener" aria-label="Abrir o WebGIS: PRODES Mata Atlântica com dados do TerraBrasilis (INPE) (abre em nova aba)" data-i18n-attr="aria-label:web.c2Open">
+        <img src="assets/img/webgis/webgis-mata-atlantica.jpg" alt="" loading="lazy" width="1200" height="900">
+        <span class="badge" aria-hidden="true" data-i18n="web.openMap">Acessar ↗</span>
+      </a>
+      <div class="card-body">
+        <p class="eyebrow" data-i18n="web.c2Eyebrow">WebGIS · (em inglês)</p>
+        <h2 class="card-title" data-i18n="web.c2Title">PRODES Mata Atlântica com dados do TerraBrasilis (INPE)</h2>
+        <p data-i18n="web.c2Text1">WebGIS em inglês que consome, em tempo real, os serviços públicos de mapas (WMS e WFS) do GeoServer do TerraBrasilis, plataforma do INPE. São apresentadas camadas do monitoramento PRODES do bioma Mata Atlântica: limite do bioma, unidades de conservação, massas d’água e o mosaico temporal de imagens de satélite, com escolha da data.</p>
+        <p data-i18n="web.c2Text2">O usuário pode consultar atributos com um clique, abrir a tabela de atributos, aplicar filtros executados no próprio servidor, medir distâncias e áreas e baixar os dados em Shapefile, GeoJSON, KML ou CSV, gerados diretamente pelo GeoServer.</p>
+        <ul class="tags">
+          <li>OpenLayers</li>
+          <li>WMS/WFS</li>
+          <li>GeoServer</li>
+          <li>TerraBrasilis/INPE</li>
+          <li>JavaScript</li>
+          <li>GitHub Pages</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://akyzia.github.io/webgis_project/" target="_blank" rel="noopener" data-i18n="web.open">Acessar ↗</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card-media" href="https://akyzia.github.io/webgis_project_offline_pt/" target="_blank" rel="noopener" aria-label="Abrir o WebGIS: Mapeamento de campo offline (abre em nova aba)" data-i18n-attr="aria-label:web.c3Open">
+        <img src="assets/img/webgis/webgis-mapeamento-campo.jpg" alt="" loading="lazy" width="1200" height="900">
+        <span class="badge" aria-hidden="true" data-i18n="web.openMap">Acessar ↗</span>
+      </a>
+      <div class="card-body">
+        <p class="eyebrow" data-i18n="web.c3Eyebrow">WebGIS · Uso em campo</p>
+        <h2 class="card-title" data-i18n="web.c3Title">Mapeamento de campo, também sem internet</h2>
+        <p data-i18n="web.c3Text1">WebGIS feito para mapeamentos de campo, como classes de rede viária e hidrografia. Funciona no celular e pode ser instalado como aplicativo. O usuário desenha pontos, linhas, áreas, retângulos e círculos sobre a imagem de satélite, marca pontos na própria posição pelo GPS e vê automaticamente comprimento, área, perímetro e coordenadas UTM.</p>
+        <p data-i18n="web.c3Text2">Os desenhos ficam salvos no próprio aparelho e a área de trabalho pode ser guardada para uso offline. É possível importar Shapefile, KML e KMZ em qualquer sistema de coordenadas, converter coordenadas entre lat/long e UTM e baixar os dados em Shapefile, KML ou CSV (SIRGAS 2000 ou WGS 84).</p>
+        <ul class="tags">
+          <li>OpenLayers</li>
+          <li>Proj4js</li>
+          <li>JavaScript</li>
+          <li>PWA/offline</li>
+          <li>GPS</li>
+          <li>GitHub Pages</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://akyzia.github.io/webgis_project_offline_pt/" target="_blank" rel="noopener" data-i18n="web.open">Acessar ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer" data-i18n="common.footer">Portfólio | Bruna Borges da Rocha</footer>
+
+<script src="assets/js/nav.js"></script>
+
+</body>
+</html>

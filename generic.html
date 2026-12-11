@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="sol.title">Soluções Geoespaciais | Bruna Borges da Rocha</title>
+  <meta name="description" content="Projetos de soluções geoespaciais de Bruna Borges da Rocha, com vídeos de demonstração." data-i18n-attr="content:sol.desc">
+  <meta name="theme-color" content="#2c2264">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/nav.css">
+  <link rel="stylesheet" href="assets/css/paginas.css">
+  <script src="assets/js/i18n.js"></script>
+</head>
+<body class="pagina">
+<header class="site-header">
+  <a class="brand" href="index.html">Bruna Borges da Rocha<span data-i18n="common.role">Analista SIG</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  <nav id="site-menu" class="site-nav" aria-label="Menu principal" data-i18n-attr="aria-label:common.navLabel">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+      <li><a href="generic.html" data-i18n="nav.solutions">Soluções Geoespaciais</a></li>
+      <li><a href="webgis.html" data-i18n="nav.webgis">WebGIS</a></li>
+      <li><a href="generic2.html" data-i18n="nav.cartography">Cartografia</a></li>
+      <li><a href="generic3.html" data-i18n="nav.reports">Relatórios</a></li>
+      <li><a href="generic4.html" data-i18n="nav.article">Artigo Científico</a></li>
+      <li><a href="index.html#for" data-i18n="nav.contact">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="conteudo">
+  <header class="intro">
+    <h1 data-i18n="sol.h1">Soluções geoespaciais</h1>
+    <p data-i18n="sol.intro">Alguns projetos desenvolvidos como exemplos de soluções geoespaciais. Clique na prévia de cada projeto para assistir à demonstração completa em vídeo.</p>
+  </header>
+
+  <div class="cards">
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/Dens_Demo_Mapa_Interativo.mp4" data-title="Mapa interativo para apresentação de resultados" aria-label="Assistir ao vídeo: Mapa interativo para apresentação de resultados" data-i18n-attr="data-title:sol.c1Title;aria-label:sol.c1Watch">
+        <video class="preview" src="assets_generic/previews/mapa_interativo.mp4" poster="assets_generic/previews/mapa_interativo.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c1Title">Mapa interativo para apresentação de resultados</h2>
+        <p data-i18n="sol.c1Text">Neste exemplo, desenvolvi um mapa cloroplético interativo sobre óbitos causados pela dengue no Brasil, conforme dados do DataSus (13/05/2024). Além da informação sobre o número de óbitos, também é informado a densidade demográfica (hab/km²) que o Estado possui, conforme censo demográfico do IBGE de 2022. Para a produção, foi utilizada a linguagem de programação python, aplicando bibliotecas como folium, pandas, geopandas, branca, shapely, além de alguns plugins e módulos.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/LST - Post.mp4" data-title="Análise de temperatura de superfície terrestre" aria-label="Assistir ao vídeo: Análise de temperatura de superfície terrestre" data-i18n-attr="data-title:sol.c2Title;aria-label:sol.c2Watch">
+        <video class="preview" src="assets_generic/previews/lst.mp4" poster="assets_generic/previews/lst.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c2Title">Análise de temperatura de superfície terrestre</h2>
+        <p data-i18n="sol.c2Text">Neste exemplo, desenvolvi uma aplicação na plataforma de desenvolvimento e análises geoespaciais em nuvem Google Earth Engine, por meio de linguagem de programação javascript. A aplicação permite visualizar as áreas com maior temperatura de superficíe terrestre (LST) no município de São Ludgero, utilizando o parâmetro de índice de vegetação NDVI. Essa aplicação foi possível por meio de processamento digital de imagens (PDI) de satélite Landsat 8, e inclui também um gráfico que compara a variação de LST em ambientes vegetados x ambientes construídos.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/3D_OK.mp4" data-title="Análise de uso e cobertura do solo" aria-label="Assistir ao vídeo: Análise de uso e cobertura do solo" data-i18n-attr="data-title:sol.c3Title;aria-label:sol.c3Watch">
+        <video class="preview" src="assets_generic/previews/uso_solo_3d.mp4" poster="assets_generic/previews/uso_solo_3d.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c3Title">Análise de uso e cobertura do solo</h2>
+        <p data-i18n="sol.c3Text">Neste exemplo, desenvolvi um mapa interativo utilizando JavaScript, HTML e CSS para a visualização de dados geoespaciais. A produção foi realizada com a API da ESRI ArcGIS Maps SDK for JavaScript, integrando diversos módulos essenciais como ImageryLayer, Locate, SceneView, entre outros. O principal objetivo nesta aplicação é permitir ao usuário a visualização interativa e em 3D de classes de uso e cobertura do solo, garantindo uma interface dinâmica e intuitiva.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/Rotas.mp4" data-title="Planejamento de rotas com mapa interativo" aria-label="Assistir ao vídeo: Planejamento de rotas com mapa interativo" data-i18n-attr="data-title:sol.c4Title;aria-label:sol.c4Watch">
+        <video class="preview" src="assets_generic/previews/rotas.mp4" poster="assets_generic/previews/rotas.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c4Title">Planejamento de rotas com mapa interativo</h2>
+        <p data-i18n="sol.c4Text">Para esta aplicação foi utilizada a linguagem de programação JavaScript, HTML e CSS. O objetivo principal consiste no planejamento de rotas automáticas. Para a produção, foi utilizada a API openrouteservive, bem como a biblioteca leaflet. A aplicação permite ao usuário criar rotas com o menor trajeto possível, bastando identificar no mapa interativo a localização inicial e final que deseja percorrer, permitindo o planejamento de diversas rotas.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/CHIRPS -2024.mp4" data-title="Análise climatológica com dados CHIRPS" aria-label="Assistir ao vídeo: Análise climatológica com dados CHIRPS" data-i18n-attr="data-title:sol.c5Title;aria-label:sol.c5Watch">
+        <video class="preview" src="assets_generic/previews/chirps.mp4" poster="assets_generic/previews/chirps.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c5Title">Análise climatológica com dados CHIRPS</h2>
+        <p data-i18n="sol.c5Text">Utilizando dados CHIRPS de precipitação através do pacote geemap, pacote que permite a interação com a plataforma Google Earth Engine (GEE). Neste exemplo é obtida a média da precipitação diária (mm/d) entre janeiro e julho para o estado do Paraná (PR). A média foi obtida processando a coleção de imagens diárias do CHIRPS e calculando a média dos valores de precipitação para cada pixel dentro do período e da área de interesse.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/MDE_GEE.mp4" data-title="Modelo Digital de Elevação com Google Earth Engine" aria-label="Assistir ao vídeo: Modelo Digital de Elevação com Google Earth Engine" data-i18n-attr="data-title:sol.c6Title;aria-label:sol.c6Watch">
+        <video class="preview" src="assets_generic/previews/mde_gee.mp4" poster="assets_generic/previews/mde_gee.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c6Title">Modelo Digital de Elevação com Google Earth Engine</h2>
+        <p data-i18n="sol.c6Text">Neste exemplo, desenvolvi uma aplicação na plataforma de desenvolvimento e análises geoespaciais em nuvem Google Earth Engine. A aplicação permite visualizar o Modelo Digital de Elevação (MDE) (missão SRTM) de uma bacia hidrográfica, e inclui também um gráfico que compara a variação de altitude por estatística zonal.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/Classification_RF_OK.mp4" data-title="Classificação supervisionada com Random Forest no GEE" aria-label="Assistir ao vídeo: Classificação supervisionada com Random Forest no GEE" data-i18n-attr="data-title:sol.c7Title;aria-label:sol.c7Watch">
+        <video class="preview" src="assets_generic/previews/random_forest.mp4" poster="assets_generic/previews/random_forest.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c7Title">Classificação supervisionada com Random Forest no GEE</h2>
+        <p data-i18n="sol.c7Text">Neste exemplo, foi feita uma classificação supervisionada utilizando o algoritmo classificador Random Forest, na plataforma do Google Earth Engine. Foram utilizadas imagens Landsat 8, e para o treinamento das classes a base de uso e cobertura do solo da European Space Agency (ESA) WorldCover, que disponibiliza imagens de 10m de resolução espacial. Foram consideradas 10 "árvores" e o método de amostragem simples. Neste exemplo, a classificação foi feita considerando imagens de dois anos diferentes, a fim de quantificar a classe de agricultura em cada ano, gerando também um gráfico de barras comparativo. Por fim, também foi realizada uma validação da classificação, para verificar a sua acurácia e adequação do modelo.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/ARCGIS_ONLINE.mp4" data-title="Projeto no ArcGis Online" aria-label="Assistir ao vídeo: Projeto no ArcGis Online" data-i18n-attr="data-title:sol.c8Title;aria-label:sol.c8Watch">
+        <video class="preview" src="assets_generic/previews/arcgis_online.mp4" poster="assets_generic/previews/arcgis_online.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c8Title">Projeto no ArcGis Online</h2>
+        <p data-i18n="sol.c8Text">Neste exemplo, apresenta-se um projeto produzido no ArcGIS Pro e integrado ao ArcGIS Online, com o objetivo de demonstrar a publicação, organização e visualização de dados geoespaciais em ambiente web. Foi considerado o município de Balneário Camboriú, e inclui Modelo Digital de Elevação (MDE) da NASADEM (30 m de Resolução Espacial) e curvas de nível, classes de uso e cobertura do solo do MapBiomas (Formação Florestal e Infraestrutura Urbana) (Coleção 3.0 10 m (Beta)), centroides das edificações/construções existentes (aproximado), além das áreas de uso restrito (Declividade entre 25º a 45º).</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/Dashboard_ArcGIS.mp4" data-title="Dashboard com ArcGIS Online" aria-label="Assistir ao vídeo: Dashboard com ArcGIS Online" data-i18n-attr="data-title:sol.c9Title;aria-label:sol.c9Watch">
+        <video class="preview" src="assets_generic/previews/dashboard_arcgis.mp4" poster="assets_generic/previews/dashboard_arcgis.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c9Title">Dashboard com ArcGIS Online</h2>
+        <p data-i18n="sol.c9Text">Neste exemplo, foi realizada uma análise ambiental de uma área de drenagem delimitada, utilizando o Modelo Digital de Elevação NASADEM (30 m) e uma série temporal de 108 imagens Landsat 8 (30 m), submetidas à máscara de nuvens, abrangendo o período de 10/08/2013 a 10/08/2026. Foram gerados os índices NDVI (≥ 0,66) e NDWI (≥ 0) para estimar, respectivamente, áreas com vegetação densa e persistente e áreas com presença persistente de água, considerando a ocorrência dos respectivos limiares em pelo menos 80% dos anos válidos. Complementarmente, foram realizadas estimativas de construções existentes, recursos hídricos e possíveis áreas de nascentes, com apoio das características topográficas derivadas do modelo de elevação. O pré-processamento e as análises foram realizados no Google Earth Engine e ArcGIS Pro, com posterior publicação dos resultados no ArcGIS Online e desenvolvimento de um Dashboard para visualização e consulta das informações.</p>
+      </div>
+    </article>
+    <article class="card">
+      <button class="card-media" type="button" data-video="assets_generic/videos/Analise_MAPBIOMAS_OK.mp4" data-title="Análise temporal de áreas urbanas do MapBiomas utilizando GEE" aria-label="Assistir ao vídeo: Análise temporal de áreas urbanas do MapBiomas utilizando GEE" data-i18n-attr="data-title:sol.c10Title;aria-label:sol.c10Watch">
+        <video class="preview" src="assets_generic/previews/mapbiomas.mp4" poster="assets_generic/previews/mapbiomas.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
+        <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+      </button>
+      <div class="card-body">
+        <h2 class="card-title" data-i18n="sol.c10Title">Análise temporal de áreas urbanas do MapBiomas utilizando GEE</h2>
+        <p data-i18n="sol.c10Text">Neste exemplo, além da interação com a divisão do painel (split panel), também são gerados dois gráficos, dos quais, em um desses gráficos, é possível verificar a variação anual, comparando a diferença de área com relação ao ano anterior, no outro é possível verificar a área total da classe desejada para cada ano.</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- Projetos ocultos (para reativar, mova o cartão para dentro de .cards):
+  <article class="card">
+    <button class="card-media" type="button" data-video="assets_generic/videos/calculadora_APE.mp4" data-title="Calculadora técnica APE" aria-label="Assistir ao vídeo: Calculadora técnica APE">
+      <img src="assets_generic/img/7.png" alt="" loading="lazy" width="800" height="600">
+      <span class="play" aria-hidden="true"><i class="fas fa-play"></i></span>
+    </button>
+    <div class="card-body">
+      <h2 class="card-title">Calculadora técnica APE</h2>
+      <p>Para esta calculadora, foi utilizada a linguagem de programação JavaScript, juntamente com HTML e CSS. Essa calculadora foi pensada para facilitar o cálculo de áreas predominantemente edificadas por meio da determinação de um raio de cobertura. O grid seria uma forma de especificar uma área para a extração de centróide, e a partir do conjunto de centroides (pontos), é possível obter um percentual de área edificada no raio. Esse processo então, é posteriormente aplicado em mapas de calor, muito útil para análise geoespacial.</p>
+    </div>
+  </article>
+  -->
+</main>
+
+<footer class="site-footer" data-i18n="common.footer">Portfólio | Bruna Borges da Rocha</footer>
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Visualização" data-i18n-attr="aria-label:common.viewer">
+  <div class="modal-box">
+    <p class="modal-title"></p>
+    <button class="modal-close" type="button" aria-label="Fechar" data-i18n-attr="aria-label:common.close">&times;</button>
+    <div class="modal-media"></div>
+  </div>
+</div>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/paginas.js"></script>
+</body>
+</html>

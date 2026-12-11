@@ -1,0 +1,94 @@
+/* Features */
+
+.features {
+    display: -moz-flex;
+    display: -webkit-flex;
+    display: -ms-flex;
+    display: flex;
+    -moz-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    border-radius: 1em;
+    border: solid 1px rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.10);
+    margin: 0 0 2em 0;
+}
+
+    .features section {
+        padding: 2em 2em 2em 2em ;
+        width: 50%;
+        border-top: solid 1px rgba(255, 255, 255, 0.55);
+        position: relative;
+    }
+
+    .features section {
+        display: flex;
+        flex-direction: column; /* Alinha o conteúdo verticalmente */
+        align-items: center; /* Centraliza o conteúdo */
+        text-align: center; /* Centraliza o texto */
+    }
+        
+    /*INICIO ESTILO E ANIMAÇÃO PARA OS ICONES*/
+   /* .features section .icon {
+        margin-bottom: 10px;
+        margin-top: 20px;
+        opacity: 0; /* Começa invisível */
+      /*  transform: translateY(20px); /* Começa ligeiramente abaixo */
+       /* animation: appear 5s ease-in-out infinite; /* Animação que se repete infinitamente */
+   /* }
+    
+    @keyframes appear {
+        0% {
+            opacity: 0; /* Inicia invisível */
+           /* transform: translateY(20px); /* Inicia 20px abaixo */
+       /* }
+        50% {
+            opacity: 1; /* Fica visível */
+          /*  transform: translateY(0); /* Vai para a posição final */
+       /* }
+        100% {
+            opacity: 0; /* Fica invisível novamente */
+           /* transform: translateY(20px); /* Desce novamente */
+      /*  }
+    }
+    /*FIM ESTILO E ANIMAÇÃO PARA OS ICONES*/
+
+    .features section h3 {
+        margin-bottom: 20px; /* Espaço entre o título e o parágrafo */
+    }
+    
+        .features section:nth-child(-n + 2) {
+            border-top-width: 0;
+        }
+
+        .features section:nth-child(2n) {
+            border-left: solid 1px rgba(255, 255, 255, 0.55);
+        }
+
+     
+@media screen and (max-width: 800px) {
+            /* Tornar as .features como bloco, ocupando toda a largura */
+            .features {
+                display: block;
+            }  
+            .features section .icon {
+                margin-bottom: 10px;
+                margin-top: 10px;
+            }
+        
+            /* Configurações para a seção dentro de .features */
+            .features section {
+                border-top-width: 1px !important;  /* Adiciona a borda superior */
+                border-left-width: 0 !important;  /* Remove a borda esquerda */
+                width: 100%;  /* Garante que a seção ocupe toda a largura disponível */
+                padding: 0.5em;  /* Aplica o espaçamento uniforme em todas as direções */
+            }
+        
+            /* Remove a borda superior da primeira seção */
+            .features section:first-child {
+                border-top-width: 0 !important;  /* Remove a borda superior apenas da primeira seção */
+            }
+        }
+        
+

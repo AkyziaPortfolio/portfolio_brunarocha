@@ -1,0 +1,185 @@
+/* ==========================================================
+   Menu principal (todas as páginas)
+   ========================================================== */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem clamp(1rem, 4vw, 2.5rem);
+    padding-top: max(0.7rem, env(safe-area-inset-top));
+    background: rgba(44, 34, 100, 0.97);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    line-height: 1.3;
+}
+.site-header .brand {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+.site-header .brand span {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.68rem;
+    color: #6cf784;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+.site-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.2rem 1.4rem;
+}
+.site-nav a {
+    display: inline-block;
+    padding: 0.45rem 0;
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: none;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border-bottom: 2px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+}
+.site-nav a:hover,
+.site-nav a:focus-visible { color: #6cf784; }
+.site-nav a.active { color: #6cf784; border-bottom-color: #6cf784; }
+.site-header :focus-visible { outline: 2px solid #6cf784; outline-offset: 3px; }
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0 11px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.menu-toggle span {
+    display: block;
+    height: 2px;
+    background: #fff;
+    border-radius: 2px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Telas menores: o menu vira uma lista que abre pelo botão */
+@media screen and (max-width: 1279px) {
+    .menu-toggle { display: inline-flex; }
+    .site-nav {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        background: #2c2264;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        max-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+        transition: max-height 0.3s ease, visibility 0s linear 0.3s;
+    }
+    .site-nav.open {
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+        visibility: visible;
+        transition: max-height 0.3s ease;
+    }
+    .site-nav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 0.25rem clamp(1rem, 4vw, 2.5rem) 1rem;
+    }
+    .site-nav a {
+        display: block;
+        padding: 0.9rem 0;
+        font-size: 0.85rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .site-nav a.active { border-bottom-color: rgba(255, 255, 255, 0.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .site-nav, .site-nav.open, .menu-toggle span { transition: none; }
+}
+
+/* Telas médias: menu um pouco mais compacto para caber numa linha com o botão de idioma */
+@media screen and (min-width: 1280px) and (max-width: 1440px) {
+    .site-nav ul { gap: 0.2rem 1rem; }
+    .site-nav a { letter-spacing: 0.09em; }
+}
+
+/* ---------- Botão de idioma (PT | EN) ---------- */
+html.i18n-carregando body { visibility: hidden; }
+.site-nav { margin-left: auto; }
+.lang-switch,
+.lang-switch * { box-sizing: border-box; }
+.lang-switch {
+    display: inline-flex;
+    flex-shrink: 0;
+    padding: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+}
+.site-header .lang-switch button {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 34px;
+    padding: 0 0.6rem;
+    border: 0 !important;
+    border-radius: 999px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.72) !important;
+    font: 700 0.74rem/1 Arial, "Helvetica Neue", Helvetica, sans-serif;
+    letter-spacing: 0.1em;
+    text-transform: none;
+    overflow: visible;
+    transform: none;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+.site-header .lang-switch button::after { content: none; }
+.site-header .lang-switch button:hover { color: #6cf784 !important; transform: none; }
+.site-header .lang-switch button[aria-pressed="true"] { background: #6cf784; color: #1b1440 !important; }
+@media screen and (max-width: 1279px) {
+    .lang-switch { order: 1; margin-left: auto; }
+    .menu-toggle { order: 2; flex-shrink: 0; box-sizing: border-box; }
+    .site-header .brand { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+}
+@media screen and (max-width: 400px) {
+    .site-header { gap: 0.6rem; }
+    .site-header .brand { font-size: 0.9rem; }
+    .site-header .lang-switch button { min-width: 34px; padding: 0 0.45rem; }
+}
+@media screen and (max-width: 360px) {
+    .site-header { gap: 0.5rem; padding-left: 0.85rem; padding-right: 0.85rem; }
+    .site-header .lang-switch button { min-width: 30px; padding: 0 0.35rem; }
+    .menu-toggle { width: 40px; height: 40px; padding: 0 10px; }
+    .site-header .brand { font-size: 0.84rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .site-header .lang-switch button { transition: none; }
+}

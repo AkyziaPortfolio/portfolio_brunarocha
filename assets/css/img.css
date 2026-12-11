@@ -1,0 +1,53 @@
+
+/* Estilo geral para a div com imagem */
+#one .image {
+    width: 100%; /* A largura da div ocupa todo o espaço */
+    height: 100%; /* A altura da div ocupa todo o espaço */
+    display: flex; /* Centraliza o conteúdo flexível */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    overflow: hidden; /* Garante que a imagem não ultrapasse os limites */
+}
+
+#one .image img {
+    width: 100%; /* Faz a imagem preencher a largura */
+    height: 100%; /* Faz a imagem preencher a altura */
+    object-fit: cover; /* Preenche a div sem distorcer */
+    border-radius: 0px; /* Remove qualquer borda arredondada */
+}
+
+
+#two .image img {
+   border-radius: 50px; /* Reduz o espaço abaixo da imagem */
+}
+
+/* Mídia query para telas menores */
+@media screen and (max-width: 800px) {
+    #one .image:first-of-type {
+        display: none; /* Faz apenas a primeira div com a imagem desaparecer */
+    }
+}
+/* Mídia query para telas menores */
+@media screen and (max-width: 1050px) {
+   
+    #two .image img {
+        margin-bottom: 5px; /* Reduz o espaço abaixo da imagem */
+    }
+}
+
+/* Mídia query para telas menores */
+@media screen and (max-width: 650px) {
+
+    #One .image img {
+        margin-bottom: 5px; /* Reduz o espaço abaixo da imagem */
+        max-width: 100%; /* Reduz o tamanho para 80% da largura do container */
+        height: auto; /* Mantém a proporção da imagem */
+    }
+    #two .image img {
+        margin-bottom: 5px; /* Reduz o espaço abaixo da imagem */
+        max-width: 100%; /* Reduz o tamanho para 80% da largura do container */
+        height: auto; /* Mantém a proporção da imagem */
+    }
+}
+
+

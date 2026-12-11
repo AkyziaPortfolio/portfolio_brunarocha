@@ -1,0 +1,13 @@
+
+/*estilo dos icones de rede social linkedin e github*/
+
+.icons li a {
+    font-size: clamp(16px, 5vw, 36px) !important; /* Força o ajuste */
+    color: rgba(255, 255, 255, 0.55);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.icons li a:hover {
+    color:  #6cf784; /* Muda a cor ao passar o mouse */
+}

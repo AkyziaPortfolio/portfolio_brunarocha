@@ -1,0 +1,19 @@
+
+
+
+.title-container {
+    text-align: center; /* Centraliza os títulos no container */
+}
+
+.title-container h1 {
+    margin: 0; /* Remove o espaço padrão entre os títulos */
+    padding: 0; /* Remove o padding padrão */
+    line-height: 1.5; /* Controla o espaçamento vertical entre as linhas */
+   /* text-shadow: 2px 2px 4px rgba(173, 216, 230, 0.2); /* Sombra com tom de gelo */
+}
+
+/* Adicione um espaçamento personalizado entre os dois títulos */
+.title-container h1:first-of-type {
+    margin-bottom: 30px; /* Espaço entre o primeiro e o segundo título */
+}
+
