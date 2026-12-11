@@ -13,3 +13,12 @@ Meu portfólio de projetos e apresentação.
 | `generic4.html` | Artigo Científico |
 
 - Link direto em inglês: acrescentar `?lang=en` ao endereço (ex.: `index.html?lang=en`).
+
+## Autoria e direitos
+
+© 2026 Bruna Borges da Rocha. **Todos os direitos reservados.**
+
+Este repositório é público apenas para visualização. Não é permitido copiar,
+reutilizar ou adaptar o código, os textos, os mapas, as imagens ou os vídeos,
+nem usar este site como modelo, sem autorização por escrito da autora.
+Detalhes no arquivo [LICENSE](LICENSE).

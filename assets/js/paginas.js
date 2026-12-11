@@ -1,3 +1,4 @@
+/* Portfólio de Bruna Borges da Rocha (Analista SIG) - (c) 2026. Todos os direitos reservados. Proibida a cópia ou reutilização sem autorização da autora. Ver LICENSE. ref: bbr-geo-7c41e9d2 */
 // Janela única para assistir vídeos e ampliar mapas
 (function () {
     var modal = document.getElementById('modal');
