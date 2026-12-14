@@ -78,13 +78,13 @@ footer { padding-bottom: max(1.75em, env(safe-area-inset-bottom)); }
     #two .text { text-align: center; align-items: center; }
     .about-card { margin: 0 auto; }
     .about-tags { justify-content: center; }
-    #two .text p { text-align: center; }
+    #two .text p { text-align: justify; }
 }
 
 /* ---------- Celulares ---------- */
 @media screen and (max-width: 600px) {
-    section p, label { text-align: left; }
-    #two .text p { text-align: center; }
+    section p, label { text-align: justify; hyphens: auto; }
+    #two .text p { text-align: justify; }
     .about-label { letter-spacing: 2px; }
     .features section { padding: 1.25em 1em !important; }
     .features section h3 { font-size: 1.05rem; }
