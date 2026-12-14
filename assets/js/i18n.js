@@ -63,7 +63,7 @@
         "index.phoneNumber": "+55&nbsp;(48)&nbsp;99141&#8209;2514",
         "index.mapTitle": "Map of Criciúma, SC, Brazil",
 
-        // ---------- Soluções Geoespaciais (generic.html) ----------
+        // ---------- Soluções Geoespaciais (geosolutions.html) ----------
         "sol.title": "Geospatial Solutions | Bruna Borges da Rocha",
         "sol.desc": "Geospatial solution projects by Bruna Borges da Rocha, with demo videos.",
         "sol.h1": "Geospatial solutions",
@@ -120,7 +120,7 @@
         "web.c3Text1": "A WebGIS built for field mapping, such as road network classes and hydrography. It runs on mobile phones and can be installed as an app. Users draw points, lines, areas, rectangles, and circles over satellite imagery, add points at their own GPS position, and automatically see length, area, perimeter, and UTM coordinates.",
         "web.c3Text2": "Drawings are saved on the device itself, and the working area can be stored for offline use. Users can import Shapefile, KML, and KMZ in any coordinate system, convert coordinates between lat/long and UTM, and download the data as Shapefile, KML, or CSV (SIRGAS 2000 or WGS 84).",
 
-        // ---------- Cartografia (generic2.html) ----------
+        // ---------- Cartografia (cartography.html) ----------
         "map.title": "Cartography | Bruna Borges da Rocha",
         "map.desc": "Maps produced in GIS software by Bruna Borges da Rocha.",
         "map.h1": "Cartographic work",
@@ -151,7 +151,7 @@
         "map.c6Enlarge": "Enlarge the map: Stream Order Map",
         "map.c6Text1": "This map shows the order of streams generated from an SRTM (30 m) Digital Elevation Model (DEM). First, the DEM was preprocessed to remove spurious sinks; then flow direction and flow accumulation were computed, which allowed the streams to be extracted using the raster calculator. From these generated drainage lines, the order of each stream can then be determined. In this example, the Strahler method was applied, in which first-order streams are those connected directly to springs. This map was produced in ArcGIS/ArcMap 10.5.",
 
-        // ---------- Relatórios (generic3.html) ----------
+        // ---------- Relatórios (reports.html) ----------
         "rep.title": "Reports | Bruna Borges da Rocha",
         "rep.desc": "Simplified reports based on geospatial analyses.",
         "rep.h1": "Simplified reports",
@@ -163,7 +163,7 @@
         "rep.openPdf": "Open PDF",
         "rep.download": "Download",
 
-        // ---------- Artigo Científico (generic4.html) ----------
+        // ---------- Artigo Científico (articles.html) ----------
         "art.title": "Scientific Article | Bruna Borges da Rocha",
         "art.desc": "Scientific article by Bruna Borges da Rocha published in a Qualis A1 journal.",
         "art.h1": "Scientific article published in the journal Ra’e Ga: o Espaço Geográfico em Análise",
