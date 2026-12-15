@@ -18,9 +18,9 @@ app.use(bodyParser.json());
 // Servir arquivos da pasta raiz do projeto
 app.use(express.static(path.join(__dirname, '..', '..'))); //se eu fechar o bash onde o servidor esta rodando , nao funcionara mais
 
-// Servir o index.html da raiz
+// Servir o main.html da raiz
 app.get('/', (req, res) => {
-    res.sendFile(path.join(__dirname, '..', '..', 'index.html'));
+    res.sendFile(path.join(__dirname, '..', '..', 'main.html'));
 });
 
 

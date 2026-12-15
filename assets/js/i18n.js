@@ -9,7 +9,7 @@
 //   edite aqui; para incluir um texto novo, crie a chave aqui e marque o elemento no HTML.
 // - A escolha do visitante fica salva no navegador e vale para todas as páginas.
 // - Também dá para abrir direto em inglês com ?lang=en no endereço
-//   (ex.: https://seusite/index.html?lang=en), útil para enviar a recrutadores.
+//   (ex.: https://seusite/main.html?lang=en), útil para enviar a recrutadores.
 (function () {
     var EN = {
         // ---------- Comum a todas as páginas ----------
@@ -26,7 +26,7 @@
         "common.viewer": "Viewer",
         "common.close": "Close",
 
-        // ---------- Início (index.html) ----------
+        // ---------- Início (main.html) ----------
         "index.title": "Portfolio | Bruna Borges da Rocha",
         "index.desc": "Portfolio of Bruna Borges da Rocha, GIS analyst and geospatial solutions developer.",
         "index.aboutTitle": "About me",

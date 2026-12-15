@@ -5,14 +5,15 @@ Meu portfólio de projetos e apresentação.
 
 | Arquivo | Aba no menu |
 |---|---|
-| `index.html` | Início (Sobre mim, Experiência e Contato) |
+| `main.html` | Início (Sobre mim, Experiência e Contato) |
+| `index.html` | Só redireciona para `main.html` (o GitHub Pages abre o index.html na raiz do domínio) |
 | `geosolutions.html` | Soluções Geoespaciais (vídeos) |
 | `webgis.html` | WebGIS |
 | `cartography.html` | Cartografia (mapas) |
 | `reports.html` | Relatórios |
 | `articles.html` | Artigo Científico |
 
-- Link direto em inglês: acrescentar `?lang=en` ao endereço (ex.: `index.html?lang=en`).
+- Link direto em inglês: acrescentar `?lang=en` ao endereço (ex.: `main.html?lang=en`).
 
 ## Autoria e direitos
 

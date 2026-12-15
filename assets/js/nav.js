@@ -20,7 +20,7 @@
     window.matchMedia('(min-width: 1280px)').addEventListener('change', function (e) { if (e.matches) setOpen(false); });
 
     // destaca o link da página atual
-    var page = location.pathname.split('/').pop() || 'index.html';
+    var page = location.pathname.split('/').pop() || 'main.html';
     nav.querySelectorAll('a').forEach(function (a) {
         var href = a.getAttribute('href');
         if (href === page && !location.hash) a.classList.add('active');
